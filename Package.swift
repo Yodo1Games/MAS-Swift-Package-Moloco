@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
         .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", exact: "4.10.0"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationMoloco ====================
@@ -31,7 +31,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationMoloco",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationMoloco/Yodo1MasMediationMoloco-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationMoloco/Yodo1MasMediationMoloco-5.0.0-beta.6.zip",
             checksum: "74acfbf25ec8b3b65a545a1d5104fd2a8ceb895d266d46d8c2c3c0cfb6c13df5"
         ),
         // ==================== Yodo1MasMediationMoloco-AppLovinMediationMolocoAdapter ====================
@@ -46,7 +46,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationMolocoAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationMoloco/AppLovinMediationMolocoAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationMoloco/AppLovinMediationMolocoAdapter-5.0.0-beta.6.zip",
             checksum: "3bd932938441c127dd8359586ac04536ac3104461378a181075ebc6441f09671"
         ),
         // ==================== Yodo1MasMediationMoloco-MolocoAdapter ====================
@@ -61,7 +61,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "MolocoAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationMoloco/MolocoAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationMoloco/MolocoAdapter-5.0.0-beta.6.zip",
             checksum: "a50e1691d372fc56168683a836d128a4937b688300b03343a812db21a2714277"
         ),
     ]
